@@ -1,0 +1,20 @@
+# Python virtual environments
+venv/
+env/
+.venv/
+ENV/
+my_venv/
+
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.m4v
+*.wmv
+
+# Optional: generated outputs
+output/
+
+Videos
+Video_2

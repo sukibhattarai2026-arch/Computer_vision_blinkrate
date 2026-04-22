@@ -1,0 +1,54 @@
+{
+  "n_video_chunks": 1,
+  "video_files": [
+    "D:\\Assignment\\Computer Vision\\Computer Vision Blink rate\\Video_2\\WIN_20260217_13_10_22_Pro.mp4"
+  ],
+  "total_duration_seconds": 312.32076666666666,
+  "total_duration_hours": 0.08675576851851852,
+  "total_frames_reported_by_videos": 9339,
+  "processed_frames": 4670,
+  "landmark_frames": 4670,
+  "detector_frames": 467,
+  "blink_count": 12,
+  "blink_rate_per_second": 0.03842203683115105,
+  "blink_rate_per_minute": 2.305322209869063,
+  "measurements_px_median": {
+    "left_eye_width_px": 63.93795400586524,
+    "right_eye_width_px": 61.97763411025931,
+    "left_eye_height_px": 22.060644584765285,
+    "right_eye_height_px": 21.851577979009402,
+    "eye_width_avg_px": 62.91719420490591,
+    "eye_height_avg_px": 21.90878791104211,
+    "mouth_width_px": 118.80761753758026,
+    "mouth_height_px": 0.3483498565752121,
+    "nose_width_px": 99.95254876266917,
+    "nose_height_px": 104.1531542233562,
+    "face_height_forehead_to_chin_px": 389.86711085513457,
+    "face_width_cheek_to_cheek_px": 315.8401764253822,
+    "face_width_tragion_to_tragion_px": 312.12267318586925
+  },
+  "measurements_cm_median": {
+    "left_eye_width_cm": 2.7040041156344636,
+    "right_eye_width_cm": 2.6211001011395316,
+    "left_eye_height_cm": 0.932968135722366,
+    "right_eye_height_cm": 0.9241264864829523,
+    "eye_width_avg_cm": 2.6608350973919497,
+    "eye_height_avg_cm": 0.926545955389596,
+    "mouth_width_cm": 5.024500576932325,
+    "mouth_height_cm": 0.014732086137345614,
+    "nose_width_cm": 4.22709965347998,
+    "nose_height_cm": 4.404747728562464,
+    "face_height_forehead_to_chin_cm": 16.487895002178146,
+    "face_width_cheek_to_cheek_cm": 13.357217168047093,
+    "face_width_tragion_to_tragion_cm": 13.2
+  },
+  "scale_cm_per_px_used": 0.04229106416802791,
+  "notes": [
+    "Blink counting uses MediaPipe Face Landmarker blendshapes eyeBlinkLeft and eyeBlinkRight.",
+    "Face width tragion-to-tragion is closest to the requested ear-to-ear estimate and requires the optional Face Detector model.",
+    "If the Face Detector model is not supplied, cheek-to-cheek width remains available as a fallback approximation.",
+    "Face height is reported as an approximate forehead-to-chin distance using face landmarks.",
+    "Absolute cm values require either --scale_cm_per_px or --reference_face_width_cm; otherwise results remain in pixels.",
+    "Chunk boundaries are handled continuously so blink state is preserved across clips."
+  ]
+}
