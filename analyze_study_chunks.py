@@ -5,25 +5,7 @@ Analyze multiple video chunks from a long study session and estimate:
 (A) Blink rate
 (B) Approximate eye, nose, mouth, and face dimensions
 
-This script is designed for chunked video, not one giant 4-hour file.
-It processes clips in order, keeps a continuous blink state across chunk
-boundaries, and outputs a single aggregated summary.
 
-Dependencies:
-    pip install mediapipe opencv-python numpy
-
-Models:
-    - Face Landmarker model (.task)
-    - Face Detector model (.tflite) for tragion-based face-width estimate
-
-Typical use:
-    python analyze_study_chunks.py \
-        --input_dir ./chunks \
-        --output_dir ./output \
-        --face_landmarker_model ./models/face_landmarker.task \
-        --face_detector_model ./models/blaze_face_short_range.tflite \
-        --frame_stride 2 \
-        --detector_stride 10
 """
 
 from __future__ import annotations
@@ -44,11 +26,7 @@ import numpy as np
 
 Point = Tuple[float, float]
 
-# -----------------------------
-# Landmark indices
-# -----------------------------
-# These are practical landmark selections commonly used for facial geometry
-# measurements with MediaPipe's face mesh / face landmarker output.
+
 
 LEFT_EYE_OUTER = 33
 LEFT_EYE_INNER = 133
